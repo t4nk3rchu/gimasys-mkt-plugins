@@ -1,0 +1,8 @@
+{
+  "name": "gimasys-mkt",
+  "version": "0.6.1",
+  "description": "Bộ skill tự động hóa Marketing cho Gimasys: kiểm tra môi trường và thiết lập Config-first, thu thập & phân tích Signal Tracker, quy trình Bước C (Content, Campaign, Event), cùng khung quy trình Sales Digest và Leads/MQL.",
+  "author": {
+    "name": "Gimasys Marketing"
+  }
+}

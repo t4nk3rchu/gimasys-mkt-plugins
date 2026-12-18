@@ -1,0 +1,12 @@
+{
+  "name": "gimasys",
+  "owner": { "name": "Gimasys" },
+  "metadata": { "description": "Plugin nội bộ của Gimasys" },
+  "plugins": [
+    {
+      "name": "gimasys-mkt",
+      "source": "./plugins/gimasys-mkt",
+      "description": "Bộ skill Marketing Automation của Gimasys: kiểm tra môi trường, Signal Tracker, khung Sales Digest, Content, Campaign/Event, Leads/MQL."
+    }
+  ]
+}
